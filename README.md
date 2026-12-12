@@ -65,3 +65,5 @@ sudo pacman -S base-devel ncurses ffmpeg
 ![AURA](imagenes/scrshot.png)
 
 ---
+
+*Omar Carabajal · 12 Dic 2026 · Daireaux, Buenos Aires, Argentina*
