@@ -31,6 +31,7 @@ El juego cuenta con un panel lateral y superior que registra el progreso en tiem
 * Contador de Intentos Totales, Aciertos, Fallidos y Casillas Repetidas.
 * Cálculo dinámico del porcentaje de efectividad.
 * Interfaz responsiva adaptada a las coordenadas de la terminal.
+* Fontsize recomendada 10
 
 ---
 
@@ -61,6 +62,6 @@ sudo pacman -S base-devel ncurses ffmpeg
 ## Capturas
 
 ### 01
-(imagenes/scrshot.png)
+![AURA](imagenes/scrshot.png)
 
 ---
