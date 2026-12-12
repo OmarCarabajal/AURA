@@ -187,7 +187,7 @@ int main()
     
     c = getch();
     if (c != 's' && c != 'S')
-      break;
+      break;            /* no, chau */
     
     move(y_msg, 0);
     clrtoeol();
