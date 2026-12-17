@@ -1,5 +1,5 @@
 ## 📜 Historia del proyecto
-Este juego fue desarrollado originalmente entre 2017 y 2018. En 2026, quise sacarlo del baúl, pulir los detalles de la interfaz visual en ncurses y liberarlo de forma pública para que pueda ser utilizado como una herramienta educativa.
+Este juego forma parte de los juegos desarrollados originalmente entre 2017 y 2018. En 2026 quise sacarlo del baúl, pulir los detalles de la interfaz visual en ncurses y liberarlo de forma pública.
 
 # 🧮 Aura 1.0 (Aprende usando respuesta y acierto) - Juego educativo tipo arcade en C
 
@@ -49,7 +49,7 @@ sudo pacman -S base-devel ncurses ffmpeg
 ```
 
 ### Compilación y Ejecución:
-1. Clona el repositorio o descarga el archivo `aura.c`.
+1. Clona el repositorio.
 2. Compila el archivo en tu terminal enlazando la librería ncurses:
    ```bash
    make clean
