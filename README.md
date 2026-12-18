@@ -1,5 +1,5 @@
 ## 📜 Historia del proyecto
-Este juego forma parte de los juegos desarrollados originalmente entre 2017 y 2018. En 2026 quise sacarlo del baúl, pulir los detalles de la interfaz visual en ncurses y liberarlo de forma pública.
+Este juego forma parte de los juegos desarrollados originalmente entre 2017 y 2019.
 
 # 🧮 Aura 1.0 (Aprende usando respuesta y acierto) - Juego educativo tipo arcade en C
 
