@@ -62,7 +62,7 @@ sudo pacman -S base-devel ncurses ffmpeg
 ## Capturas
 
 ### 01
-![AURA](imagenes/scrshot.png)
+![aura](imagenes/scrshot.png)
 
 ---
 
